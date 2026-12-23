@@ -8,8 +8,8 @@ so the entry can be tested locally.
 import os
 
 LINE = (
-    "I permanently reassigned your left grey sock to lint duty: you ran me "
-    "at 2 a.m. on quick wash with a duvet, two jeans, and zero remorse."
+    "I ate the left argyle sock, not the right: you called three hoodies "
+    "delicates, slammed my door, so I promoted it to lint and left its twin to grieve."
 )
 
 
@@ -23,6 +23,8 @@ def main():
     text = LINE.strip()
     assert 1 <= len(text) <= 160, len(text)
     assert "\n" not in text
+    assert not (text.startswith('"') and text.endswith('"'))
+    assert text.startswith("I "), "excuse must be in the machine's first-person voice"
     with open(output_path(), "w", encoding="utf-8") as handle:
         handle.write(text)
 
