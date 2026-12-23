@@ -8,8 +8,8 @@ so the entry can be tested locally.
 import os
 
 LINE = (
-    "I ate your left grey sock because you ran me at 2 a.m. on quick wash "
-    "with a duvet and two pairs of jeans, then acted surprised I needed a snack."
+    "I permanently reassigned your left grey sock to lint duty: you ran me "
+    "at 2 a.m. on quick wash with a duvet, two jeans, and zero remorse."
 )
 
 
